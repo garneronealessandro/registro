@@ -1,0 +1,17 @@
+[
+  {
+    "nome":"Sofia",
+    "congnome":"Bianchi",
+    "classe":"3L",
+    "voti":[
+    {
+      "materia":"storia",
+      "voto":9
+    },
+    {
+    "materia":"informatica",
+    "voto":6
+    }
+    ]
+  }
+]
